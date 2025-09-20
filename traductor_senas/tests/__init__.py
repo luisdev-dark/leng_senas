@@ -1,0 +1,1 @@
+# Tests del traductor de señas

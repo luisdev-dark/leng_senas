@@ -1,0 +1,21 @@
+# Traductor de Lenguaje de Señas - Requirements
+# IMPORTANTE: MediaPipe requiere Python 3.10 o inferior
+# Compatible con MediaPipe y OpenCV
+
+# Computer Vision (Dependencias críticas)
+opencv-python>=4.5.0
+mediapipe==0.10.5
+
+# Web Framework
+flask>=2.0.0
+
+# Scientific Computing
+numpy>=1.21.0
+
+# Data Processing
+PyYAML>=6.0
+
+# Development Tools (Instalar después)
+# pytest>=6.0.0
+# black>=21.0.0
+# flake8>=3.9.0

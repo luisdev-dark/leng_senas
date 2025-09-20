@@ -1,0 +1,70 @@
+# Entornos virtuales
+traductor_env/
+traductor_env_py310/
+venv/
+env/
+.venv/
+
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Archivos de configuración
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Archivos temporales
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Archivos de log
+*.log
+logs/
+
+# Archivos de datos
+*.db
+*.sqlite
+*.sqlite3
+
+# Archivos de backup
+*.bak
+*.backup
+
+# Archivos de documentación generados
+*.pdf
+*.docx
+
+# Archivos de instalación
+*.msi
+*.exe
+*.dmg
+
+# Archivos de análisis
+ANALYSIS.md
+README_IMPROVED.md
+
+# Scripts temporales
+setup.py
